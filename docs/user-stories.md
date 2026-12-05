@@ -16,6 +16,10 @@ Referensi Issue: #1
 
 
 
+Prioritas: Tinggi
+
+
+
 \## 2. Melihat Daftar Menu
 
 Sebagai kasir, saya ingin melihat daftar menu agar dapat mengetahui makanan yang tersedia.
@@ -23,6 +27,10 @@ Sebagai kasir, saya ingin melihat daftar menu agar dapat mengetahui makanan yang
 
 
 Referensi Issue: #2
+
+
+
+Prioritas: Tinggi
 
 
 
@@ -36,6 +44,10 @@ Referensi Issue: #3
 
 
 
+Prioritas: Sedang
+
+
+
 \## 4. Mencatat Transaksi
 
 Sebagai kasir, saya ingin mencatat transaksi agar pembelian pelanggan tersimpan di sistem.
@@ -43,6 +55,10 @@ Sebagai kasir, saya ingin mencatat transaksi agar pembelian pelanggan tersimpan 
 
 
 Referensi Issue: #5
+
+
+
+Prioritas: Tinggi
 
 
 
@@ -56,6 +72,10 @@ Referensi Issue: #9
 
 
 
+Prioritas: Tinggi
+
+
+
 \## 6. Melihat Status Pesanan
 
 Sebagai mahasiswa, saya ingin melihat status pesanan agar mengetahui perkembangan pesanan saya.
@@ -63,6 +83,10 @@ Sebagai mahasiswa, saya ingin melihat status pesanan agar mengetahui perkembanga
 
 
 Referensi Issue: #11
+
+
+
+Prioritas: Sedang
 
 
 
@@ -76,6 +100,10 @@ Referensi Issue: #14
 
 
 
+Prioritas: Sedang
+
+
+
 \## 8. Melihat Laporan Penjualan
 
 Sebagai pengelola, saya ingin melihat laporan penjualan harian agar dapat memantau hasil penjualan kantin.
@@ -83,4 +111,8 @@ Sebagai pengelola, saya ingin melihat laporan penjualan harian agar dapat memant
 
 
 Referensi Issue: #16
+
+
+
+Prioritas: Sedang
 
