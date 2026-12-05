@@ -46,7 +46,15 @@
 
 
 
+&#x20;  \*\*Alasan:\*\* Fitur ini tidak menjadi prioritas karena proyek lebih berfokus pada pemesanan dan pengambilan makanan secara langsung di kantin.
+
+
+
 2\. \*\*Pembayaran Menggunakan Kartu Kredit\*\*  
 
 &#x20;  Sistem belum mencakup pembayaran menggunakan kartu kredit.
+
+
+
+&#x20;  \*\*Alasan:\*\* Fitur pembayaran kartu kredit belum menjadi kebutuhan utama dalam pengembangan awal aplikasi KantinKita.
 
