@@ -17,3 +17,16 @@ Fitur yang direncanakan dalam proyek KantinKita:
 ## 4. Daftar Berkas Repository
 - `README.md`: Dokumentasi utama proyek KantinKita.
 - `docs/`: Folder untuk menyimpan dokumen perencanaan dan kebutuhan proyek.
+## 5. Cara Menggunakan Repository
+
+Repository ini berisi dokumentasi perencanaan aplikasi KantinKita.
+
+Cara menggunakan repository:
+1. Buka repository KantinKita melalui GitHub.
+2. Buka folder `docs/` untuk melihat dokumen proyek.
+3. Pilih dokumen yang ingin dibaca, seperti visi produk, ruang lingkup, profil pengguna, dan kebutuhan sistem.
+4. Baca dokumentasi sesuai kebutuhan.
+
+## 6. Cara Menjalankan Proyek
+
+Repository ini saat ini berfokus pada dokumentasi dan perencanaan aplikasi. Oleh karena itu, belum tersedia aplikasi yang dapat dijalankan secara langsung.
